@@ -10,7 +10,7 @@ from telegram.ext import Application, MessageHandler, filters, ContextTypes
 
 TELEGRAM_TOKEN = os.environ["TELEGRAM_TOKEN"]
 GEMINI_API_KEY = os.environ["GEMINI_API_KEY"]
-MODELS = ["gemini-2.5-flash", "gemini-2.0-flash", "gemini-flash-latest"]
+MODELS = ["gemini-3.5-flash-lite", "gemini-flash-latest", "gemini-2.5-flash"]
 
 client = genai.Client(api_key=GEMINI_API_KEY)
 
